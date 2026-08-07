@@ -1,1 +1,42 @@
+/* --- Giao diện mặc định (Mobile View) --- */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 10px;
+}
 
+div {
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+img {
+    width: 100%;
+    height: auto;
+}
+
+/* ==================================================
+   Query #1: Tablet View (Trigger at 772px and above)
+   ================================================== */
+@media screen and (min-width: 772px) {
+  div {
+    width: 45%;
+    display: inline-block;
+    vertical-align: top;
+    margin-right: 2%;
+  }
+
+  img {
+    max-height: 30vh;
+    width: auto;
+  }
+}
+
+/* ==================================================
+   Query #2: Large Screen View (Trigger at 998px and above)
+   ================================================== */
+@media screen and (min-width: 998px) {
+  div {
+    width: 30%;
+  }
+}
